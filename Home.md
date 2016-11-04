@@ -1,12 +1,12 @@
-Week One:
-sara:
+## Week One:
+* sara:
 
-khao:
+* khao:
 
-zin
+* zin
 
-michael:
+* michael:
 
-aaron:
+* aaron:
 
-andrew:
+* andrew:
